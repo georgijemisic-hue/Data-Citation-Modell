@@ -1,0 +1,9 @@
+cd path.to.file..
+py -3.10 -m venv py310env
+310env\Scripts\activate.bat
+
+pip install --upgrade pip
+pip install jupyter pandas matplotlib seaborn ipykernel
+
+python -m ipykernel install --user --name=py310 --display-name 'Python 3.10'
+jupyter notebook

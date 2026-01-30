@@ -1,0 +1,57 @@
+Scientometrics (2016) 107:723-744 725
+
+prerequisites for data citations we argue that the processes underlying research data sharing
+and the attitudes towards these practice (e.g., advancing knowledge by sharing or misuse of
+shared data sets; Bauer et al. 2015; Fecher et al. 2015b; Tenopir et al. 2011) must also play
+an important role in the studies and interpretation of data citations.
+
+Generally, Fecher et al. (2015b) found that 76 % of polled researchers believe that
+scientists should publish data; 88 % of respondents would actually use secondary data to
+perform original studies on its basis. In comparison to 2011 this is only a small increase in
+the results of Tenopir et al. In their survey, 83.3 % of scholars responded that they
+(somewhat) agree with “I would use other researchers’ datasets if their datasets were easily
+accessible”. In fact, the presumed visibility of research and increased reputation caused by
+data citations are strong drivers of data sharing practices and was stated by 79 % of
+respondents in the study of Fecher et al. (2015b). Tenopir et al. (2011) had 91.7 % of the
+researchers (somewhat) agreeing with “It is important that my data are cited when used by
+other researchers” and 95 % said that it is “fair to use other people’s data if there is formal
+citation of the data providers and/or funding agencies in all disseminated work making use
+of the data “(Tenopir et al. 2011, p. 10)”. Bauer et al. (2015) showed that 54 % of polled
+researchers consider citations to research data “as relevant scientific output in research
+documentation, intellectual capital report and evaluations”, although “the quality and
+traceability of the re-use of data” are not yet given (p. 49).
+
+However, Fecher et al. (2015b) revealed that the majority of researchers have not shared
+data publicly yet (only 13 % had ever publicly shared data sets). The authors also showed
+that the degree of skills related to data sharing (i.e., retrieval and publication of data sets)
+plays a major role: “Researchers that know how to make data available to others are
+significantly more willing to make data available” (p. 11; see also Tenopir et al. 2011). It is
+not only the lack of knowledge on how to make research data available, but it is also
+missing information on adequate data repositories or other places to publish the data, which
+prevents researchers from sharing (Tenopir et al. 2011; Wallis et al. 2013).
+
+The aforementioned studies mainly followed a qualitative approach by asking
+researchers about their opinions on and the frequency of data publication and sharing.
+Their results are therefore purely based on self-reporting. Hence, it is interesting to
+investigate whether the same tendencies are reflected by more quantitative evidence as
+provided by citation counts and altmetrics.
+
+We consider the qualitative studies based on self-reporting as theoretical background,
+which will guide our interpretation of data citations and data-level metrics. The combi-
+nation of both lines of research as well as the study of formal aspects of research data
+citations will add to the understanding of actual practices in sharing and referencing of
+research data, even across disciplines. It sheds light on what citation and altmetrics
+practices are currently in use, what types of data are actually cited and shared via social
+media platforms and which identifiers are popular for which data types and disciplines.
+Thus, the analyses will lay the foundation for the development of supporting processes and
+tools in research data sharing and referencing by learning, which properties make data sets
+successful (in terms of number of citations and altmetrics). Moreover, the study is a first
+approach to digging deeper into the nature and scope of Thomson Reuters Data Citation
+Index (DCI) as well as the research data landscape used for research assessment studies.
+
+This study extends previous work (Peters et al. 2015) and contributes to the research on
+data citations in describing their characteristics as well as their impact in terms of citations
+and altmetrics scores. Specifically, we tackle the following research questions grouped into
+three thematic sets:
+
+val Springer

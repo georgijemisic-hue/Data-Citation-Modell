@@ -1,0 +1,49 @@
+744 Scientometrics (2016) 107:723-744
+
+Parsons, M. A., Duerr, R., & Minster, J. B. (2010). Data citation and peer review. Eos, Transactions
+American Geophysical Union, 91(34), 297-298. doi:10.1029/2010e0340001.
+
+Peters, I., Kraker, P., Lex, E., Gumpenberger, C., & Gorraiz, J. (2015). Research data explored: Citations
+versus altmetrics. In A.A. Salah, Y. Tonta, A.A. Akdag Salah, C. Sugimoto, & U. Al (Eds.), Pro-
+ceedings of the 15th International Conference on Scientometrics and Informetrics, Istanbul, Turkey
+(pp. 172-183). http://issi2015.org/files/downloads/all-papers/0172.pdf. Accessed November 25, 2015.
+
+Piwowar, H. A., & Chapman, W. W. (2010). Public sharing of research datasets: A pilot study of associ-
+ations. Journal of Informetrics, 4, 148-156.
+
+Piwowar, H. A., Day, R. S., & Fridsma, D. B. (2007). Sharing detailed research data is associated with
+increased citation rate. PLoS One,. doi: 10.137 1/journal.pone.0000308.
+
+Piwowar, H. A., Vision, T. J., & Whitlock, M. C. (2011). Data archiving is a good investment. Nature, 473,
+285. doi:10.1038/473285a.
+
+Schlégl, C., Gorraiz, J., Gumpenberger, C., Jack, K., & Kraker, P. (2014). Comparison of downloads,
+citations and readership data for two information systems journals. Scientometrics, 101(2), 1113-1128.
+doi:10.1007/s11192-014-1365-9.
+
+Tenopir, C., Allard, S., Douglass, K., Aydinoglu, A. U., Wu, L., Read, E., et al. (2011). Data sharing by
+scientists: Practices and perceptions. PLoS One, 6(6), e21101. doi: 10.137 1/journal.pone.0021101.
+Thelwall, M., Haustein, S., Lariviére, V., Sugimoto, C. R. (2013). Do altmetrics work? Twitter and ten other
+
+social web services. PLoS One, 8(5), e64841. doi:10.1371/journal.pone.0064841.
+
+Thomson Reuters. (2012). Repository evaluation, selection, and coverage policies for the Data Citation
+Index within Thomson Reuters Web of Knowledge. _http://wokinfo.com/products_tools/
+multidisciplinary/dci/selection_essay. Accessed July 11, 2015.
+
+Torres-Salinas, D., Jimenez-Contreras, E., & Robinson-Garcia, N. (2014). How many citations are there in
+the Data Citation Index? In Proceedings of the STI Conference, Leiden, The Netherlands. http://arxiv.
+org/abs/1409.0753. Accessed July 11, 2015.
+
+Torres-Salinas, D., Martin-Martin, A., & Fuente-Gutiérrez, E. (2013a). An introduction to the coverage of
+the Data Citation Index (Thomson-Reuters): Disciplines, document types and repositories. EC3
+Working Papers, 11, June 2013. http://arxiv.org/papers/1306/1306.6584.pdf. Accessed July 11, 2015.
+
+Torres-Salinas, D., Robinson-Garcia, N., & Cabezas-Clavijo, A. (2013b). Compartir los datos de investi-
+gacion: Una introduccién al ‘Data Sharing’. El profesional de la informacién, 21, 173-184.
+
+Wallis, J. C., Rolando, E., & Borgman, C. L. (2013). If we share data, will anyone use them? Data sharing
+and reuse in the long tail of science and technology. PLoS One, 8(7), e67332. doi:10.1371/journal.
+pone.0067332.
+
+val Springer

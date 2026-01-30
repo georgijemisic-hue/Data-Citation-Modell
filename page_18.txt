@@ -1,0 +1,53 @@
+740 Scientometrics (2016) 107:723-744
+
+Table 12 Altmetrics scores for research data published between 2011 and 2013 in four selected disciplines
+(Sample 3)
+
+Subject Altmetric analysis in PLUM-X
+category
+Items Data type With = Total Total Total Total Total Total
+with DOI captures mentions usage social scores citations
+scores media
+Astronomy 1 Data set* No 0 114 32 477 623 0
+and 2 Data set No 0 31 125 106 262 0
+Astrophysics .
+3 Repository* No 0 31 63 119 213 0
+4 Data set* No 0 10 54 38 102 4
+5 Data set* No 0 7 7 75 89 0
+6 Data study No 0 0 7 0 7 0
+7 Data study Yes 0 0 0 3 3 1
+8 Data study No 0 0 0 2 2 0
+9 Data study No 0 0 0 2 2 0
+10 Data study No 0 0 0 1 1 0
+11 Data study Yes 0 0 0 1 1 0
+12 Data set No 0 0 0 1 1 0
+Chemistry 0 n.a. n.a. 0 0 0 0 0 0
+Mathematics 1 Data set No 0 0 0 2 2 0
+Sociology 1 Data set* No 0 11 0 0 11 0
+2 Data study No 0 4 0 0 4 0
+3 Data set* No 0 4 0 0 4 0
+4 Data set* No 0 4 0 0 4 0
+5 Data set* No 0 2 0 0 2 0
+6 Data set* No 0 2 0 0 2 0
+7 Data set* No 0 2 0 0 2 0
+8 Data study* No 0 2 0 0 2 0
+9 Data study* No 0 1 0 0 1 0
+10 Data set* No 0 1 0 0 1 0
+
+* Matching of source information from DCI (i.e. URL and title of research data) and result from PlumX is
+not necessarily correct because of missing or changed information in altmetrics search results. Since URLs
+are not permanent identifiers like DOIs URLs as indexed in the DCI may have disappeared or changed and,
+thus, PlumX might not have retrieved the exact same content as has been indexed by the DCI
+
+General conclusions
+
+Coverage and intensity of references to research data in DCI and social media
+channels
+
+Most of the research data still remain uncited (approx. 86 %) and total altmetrics scores
+found via aggregation tools are even lower than the number of citations. However, research
+data published from 2007 onwards have gradually attracted more citations reflecting a bias
+towards more recent research data which might be due to the awareness of and demand for
+research data reuse (Fecher et al. 2015a).
+
+val Springer

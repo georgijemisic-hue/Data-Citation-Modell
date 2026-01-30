@@ -1,0 +1,50 @@
+Scientometrics (2016) 107:723-744 739
+
+Table 11 Citation numbers for research data published between 2011 and 2013 in four selected disciplines
+(Sample 3; n = 4054 items)
+
+Subject category Citation analysis PY = 2011-2013
+
+DT All #Items # Citations Citations/item Max SD
+Astronomy and All DTs Data set 1162 2 0.00 1 0.041
+Astrophysics Data study 106 84 0.79 5 0.765
+Repository 8 0 0.00 0 0.000
+Total 1276 86 0.07 5 0.312
+With DOI Data study 4 1 0.25 1 0.500
+Total 4 1 0.25 1 0.500
+Without DOI Data set 1162 2 0.00 1 0.041
+Data study 102 83 0.81 5 0.767
+Repository 8 0 0.00 0 0.000
+Total 1272 85 0.07 5 0.311
+Chemistry All DTs Data study 990 22 0.02 1 0.147
+Repository 1 0 0.00 0
+Total 991 22 0.02 1 0.147
+With DOI Data study 373 22 0.06 1 0.236
+Total 373 22 0.06 1 0.236
+Without DOI Data study 617 0 0.00 0 0.000
+Repository 1 0 0.00 0
+Total 618 0 0.00 0 0.000
+Mathematics All DTs Data set 120 0 0.00 0 0.000
+Data study 5 1 0.20 1 0.447
+Total 125 1 0.01 1 0.089
+With DOI Data set 12 - 0.00 0 0.000
+Data study 5 1 0.20 1 0.447
+Total 17 1 0.06 1 0.243
+Without DOI Data set 108 0 0 0
+Total 108 0 0 0
+Sociology All DTs Data set 881 12 0.01 4 0.165
+Data study 781 181 0.23 41 1.645
+Total 1662 193 0.12 41 1.139
+With DOI Data set 117 0 0 0
+Data study 56 46 0.82 5 1.177
+Total 173 46 0.27 5 0.769
+Without DOI Data set 764 12 0.02 4 0.177
+Data study 725 135 0.19 41 1.668
+Total 1489 147 0.10 41 1.173
+
+them received together an altmetrics score of 213. On the other hand, data sets, data
+studies, and repositories from Sociology receive 193 citations in sum, but an altmetrics
+score of only 33. Mathematical research data are neither cited nor present on social media
+platforms.
+
+val Springer

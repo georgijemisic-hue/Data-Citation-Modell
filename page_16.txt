@@ -1,0 +1,60 @@
+738 Scientometrics (2016) 107:723-744
+
+Table 10 Top 10 research data with URL only according to the total scores as reported in PlumX
+
+Title PY Data type _ Total Total Total Total Total Total
+captures mentions social usage scores citations
+media
+DrugBank 2006 Repository 0 119 1008 23 1,150 3
+http://www.uniprot.org 2002 Repository 0 91 379 = 68 538 11
+WVS Database 1981 Repository 0 19 358 7 384 3193
+The Cell: An Image 2012 Data set 0 12 366 0 378 2
+Library—Image
+CIL: 12654
+Home | 1000 Genomes 2008 Repository 0 32 222 92 346 344
+CDC—BRFSS— 1984 Repository 0 21 160 = 68 249 13
+
+Behavioral Risk Factor
+Surveillance System
+BOSS: Dark Energy and 2011 Data study 0 31 119 63 213 5
+the Geometry of
+Space—SDSS-III
+http://bit.ly/kKHkfW 0 120 81 0 201
+
+Genotype information for 2012 Data study 0 0 0 0 187 2
+Agrostis chloroplast
+SSR, matK, and
+Agrostis nuclear SSR
+markers
+
+Human Metabolome 2005 Repository 0 17 134 16 167 3
+Database
+
+DOL. Also, disciplinary differences in the assignment of DOIs to research data types
+become apparent. In Astronomy and Astrophysics and in Chemistry only data studies have
+a DOI, while in Mathematics and Sociology, there are more data sets than data studies with
+a DOI.
+
+The investigation of the citation activity reveals that the total number of citations, as
+well as the mean and maximum values, are very low across all disciplines. In Astronomy
+and Astrophysics, 94 % of the research data remain uncited, in Chemistry it is 98 %, in
+Mathematics 99 % and in Sociology 95 %. This is in line with the results of the analyses of
+the other samples in this study and may be due to the short citation window. Discipline-
+specific citation behaviour is also visible: in Mathematics and Chemistry only research data
+with DOIs are cited, whereas in the other disciplines both DOIs and URLs are used for
+citation of research data. Sociology shows the highest citation activity, where a particular
+data study has attracted more than 40 citations, despite the short citation window.
+
+In terms of altmetrics scores, research data from Astronomy and Astrophysics have the
+greatest impact (see Table 12) and data sets receive far higher altmetrics scores than data
+studies—although we should consider that interpretation of altmetrics scores is only based
+on a very low number of research data available on social media platforms (see column
+“items with scores” in Table 12). Interestingly, research data without DOIs gain the
+highest altmetrics scores in all disciplines. Research data without DOIs from Sociology
+only receive mentions, which are exclusively derived from Facebook comments.
+
+When comparing the results of Tables 11 and 12, the same tendencies are revealed as in
+research paper citations and altmetrics scores (e.g., Haustein et al. 2014a). For example,
+eight repositories in Astronomy and Astrophysics have not been cited at all, but three of
+
+val Springer

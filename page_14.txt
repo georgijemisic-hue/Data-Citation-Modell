@@ -1,0 +1,63 @@
+736 Scientometrics (2016) 107:723-744
+
+Table 8 Citation and altmetrics overview of Sample 2 (n = 301 items) according to their subject area
+
+With DOI With URL only
+Subject areas # # # Subject areas # # #
+Items Citations Scores Items Citations Scores
+
+Sociology 35 1226 213 Genetics and Heredity 26 492 654
+
+Government and 28 793 53 Meteorology and 15 166 28
+Law Atmospheric Sciences
+
+Criminology and 22 317 42 Astronomy and 9 933 427
+Penology Astrophysics
+
+Health Care 14 1498 70 Biochemistry and 5 22 557
+Sciences and Molecular Biology;
+Services Genetics and Heredity
+
+Environmental 14 171 33 Cell Biology 4 13 383
+
+Sciences and
+Ecology; Geology
+
+Demography 12 433 28 Health Care Sciences and 3 335 68
+Services; Business and
+Economics
+
+Family Studies 10 166 26 Genetics and Heredity; 2 27 36
+
+Biochemistry and
+Molecular Biology
+
+Archaeology 10 47 139 Business and Economics 2 35 10
+Education and 9 661 40 Health Care Sciences and 2 423 2
+Educational Services
+Research
+International 9 384 46 Communication; 2 51 10
+Relations Sociology;
+Telecommunications
+
+DOI (see Table 3), only five items had altmetrics scores in PlumX, and only one DOI item
+of Sample 2 included an ORCID.
+
+Part 4: selected altmetrics scores and comparison of the results of three
+altmetrics tools
+
+Table 9 shows the general results obtained in PlumX according to the aggregation groups
+used in this tool (captures, social media, mentions, and usage) for all document types and
+with or without DOL.
+
+While DOIs for data sets seem to be important in order to get captures (mainly in
+Mendeley), a URL is sufficient for an inclusion in social media tools like Facebook,
+Twitter, etc. In Peters et al. (2015), it has been shown that cited research data with DOI
+attracting two or more citations and with at least one entry in PlumX gain more citations
+than altmetrics scores, and that there is no correlation between highly cited and highly
+altmetrics-scored research data. Altmetrics scores as reported by PlumX for the top 10
+research data-URLs with two or more citations are depicted in Table 10. Research data-
+URLs receive far more citations in total and also significantly higher altmetrics scores than
+research data with DOIs, especially when we compare mentions and social media.
+
+val Springer

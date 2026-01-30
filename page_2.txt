@@ -1,0 +1,53 @@
+724 Scientometrics (2016) 107:723-744
+
+for research data with DOIs and two or more citations. The number of cited research data
+with altmetrics “foot-prints” is even lower (4-9 %) but shows a higher coverage of
+research data from the last decade. In our study, we also found no correlation between the
+number of citations and the total number of altmetrics scores. Yet, certain data types (i.e.
+survey, aggregate data, and sequence data) are more often cited and also receive higher
+altmetrics scores. Additionally, we performed citation and altmetric analyses of all
+research data published between 2011 and 2013 in four different disciplines covered by the
+DCI. In general, these results correspond very well with the ones obtained for research data
+cited at least twice and also show low numbers in citations and in altmetrics. Finally, we
+observed that there are disciplinary differences in the availability and extent of altmetrics
+scores.
+
+Keywords Altmetrics - Citation analysis - Co-citation analysis - Citedness - Research
+data - Data Citation Index
+
+Introduction
+
+Recently, data citations have gained momentum (Piwowar and Chapman 2010; Borgman
+2012; Torres-Salinas et al. 2013b). This is reflected, among others, in the development of
+data-level metrics (DLM), an initiative driven by PLOS, UC3 and DataONE,! to track and
+measure activity on research data, and the recent announcement of CERN to provide
+digital object identifier (DOIs) for each dataset they share through their novel Open Data
+portal.” In the latter case, the aim is “to make [data sets] citable objects in the scientific
+discourse”. Data citations are citations included in the reference list of a published article
+that formally cite either the data that led to a research result or a data paper.’ Thereby, data
+citations indicate the influence and reuse of data in scientific publications.
+
+First studies on data citations showed that certain well-curated data sets receive far more
+citations or mentions in other articles than many traditional articles (Belter 2014; Parsons
+et al. 2010; Piwowar et al. 2007, 2011). Citations, however, are used as a proxy for the
+assessment of impact primarily in the “publish or perish” community. To consider other
+disciplines and stakeholders of research, such as industry, government and academia, and
+in a much broader sense, the society as a whole, altmetrics (i.e. alternative, social media-
+based indicators) are emerging as a useful instrument to assess the “societal” impact of
+research data. It is assumed that altmetrics can provide a more complete picture of research
+uptake, besides more traditional usage and citation metrics (Bornmann 2014; Konkiel
+2013). Previous work on altmetrics for research data has mainly focused on motivations for
+data sharing, creating reliable data metrics and effective reward systems (Costas et al.
+2012).
+
+The prerequisite to study the reuse of research data is clearly that the data has been
+made available to the scientific community and that it has been shared. Reuse of data can
+yet also mean that the creators of the data themselves, who then refer to their previous
+work, extensively use the data. Besides the provision and study of more technical
+
+ http://escholarship.org/uc/item/9kf081 vf.
+2 https://www.datacite.org/news/cern-launches-data-sharing-portal.html.
+
+3 http://blog.impactstory.org/data-impact-metrics/.
+
+val Springer

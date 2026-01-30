@@ -1,0 +1,55 @@
+742 Scientometrics (2016) 107:723-744
+
+scientific community so far which would result in higher altmetrics scores.'’ Third, the
+reliability of altmetrics aggregation tools is questionable as the results on the coverage of
+research data on social media platforms differ widely between tools. However, the steadily
+increasing percentage of cited research data with a DOI suggests that the adoption of this
+permanent identifier increases the online visibility of research data and may intensify
+inclusion in altmetrics tools (since they heavily rely on DOIs or other permanent identifiers
+for search) and in (automated) referencing practices on social media platforms.
+
+The first finding is in line with other studies on correlations between altmetrics and
+citations to research papers (amongst others: Thelwall et al. 2013) resulting only in low or
+moderate values. It is possible, however, that this finding is an artefact of our initial data
+collection limiting the studied data set to research data with at least two citations. The
+analysis of cited and uncited research data in four different disciplines showed that certain
+research data can get high altmetrics scores when having no citations and no DOIs. It
+seems that at the moment two different types of referencing practices on social media
+platforms exist. Presumably, DOI referencing practices and social media-activities differ
+between communities (e.g., scientists who refer to research data via DOIs in their papers
+and laymen who refer to research data via URLs in their social media-posts). It is also
+possible that the altmetrics scores depend on the audiences of social media platforms.
+
+Limitations
+
+In our opinion, our work has two limitations. Firstly, the results rely on the indexing quality
+of the DCI. Our analysis showed that the categorisation in DCI is problematic at times.
+This is illustrated by the fact that all items from figshare, which is one of the top providers
+of records, are categorised in “Miscellaneous”. The category “repository” is rather a
+source than a document type. Such incorrect assignments of data types and disciplines can
+easily lead to wrong interpretations in citation analyses. Furthermore, it should be taken
+into account that citation counts are not always traceable.
+
+Secondly, we only take into consideration data sets cited at least two times. Given that
+we cut the ‘long tail’ of uncited and barely cited research data, we excluded basic statistical
+computation such as means, SD, correlations and regressions from our study. Hence, the
+conclusions we have drawn necessarily refer to frequently cited data sets, which is in line
+with our overarching research question on the reuse of research data: What are the
+quantities, formal characteristics, and origins of successfully reused data sets (i.e. cited
+more than once) and which differences appear in formal citations and altmetrics?
+Accordingly, our study is a first step towards the understanding of research data reuse and
+citation practices and complements the work of Torres-Salinas et al. (2013b), which has
+shed light on the reliability of the DCI.
+
+Still, citations of research data should be studied in more detail. They certainly differ
+from citations of papers relying on these data with regard to dimension and purpose. For
+example, we found that entire repositories are proportionally more often cited than single
+data sets, which was confirmed by a former study (Belter 2014). Therefore, it will be
+important to study single repositories (such as figshare) in more detail. It is crucial to
+further explore the real meaning and rationale of research data citations and how they
+
+'7 figshare recently announced a partnership with Altmetric.com which might increase the visibility of
+altmetrics with respect to data sharing: http://figshare.com/blog/The_figshare_top_10_of_2014_according_
+to_altmetric/142.
+
+val Springer

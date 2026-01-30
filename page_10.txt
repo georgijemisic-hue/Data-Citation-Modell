@@ -1,0 +1,169 @@
+732
+
+Scientometrics (2016) 107:723-744
+
+Table 3. Analysis of Sample | by sources (repositories) (n = 10,934 items)
+
+Data types (with DOT)
+
+Inter-university Consortium for
+Political and Social Research
+
+Worldwide Protein Data Bank
+
+Oak Ridge National Laboratory
+Distributed Active Archive
+Center for Biogeochemical
+Dynamics
+
+Archaeology Data Service
+3TU.Datacentrum
+
+SHARE—Survey of Health,
+Ageing and Retirement
+in Europe
+
+World Agroforestry Centre
+Dryad
+
+GigaDB
+
+#Items #Citations Data types (with
+URL only)
+2530 53,041 miRBase
+229 458 Cancer Models Database
+108 508 UK Data Archive
+21 75 European Nucleotide
+Archive
+8 22 Gene Expression
+Omnibus
+4 151 National Snow and Ice
+Data Center
+3 6 Australian Data Archive
+2 4 Australian Antarctic Data
+Centre
+2 5 nmrshiftdb2
+
+Finnish Social Science
+Data Archive
+
+# Items
+
+3456
+
+864
+836
+
+361
+
+353
+
+298
+
+264
+
+249
+
+219
+183
+
+# Citations
+
+10,209
+
+2698
+25,479
+
+1346
+
+754
+
+2796
+
+2469
+
+1621
+
+445
+913
+
+Table 4 Analysis of Sample | by data types (manually merged), top 10 types (n = 10,934 items)
+
+Data types (with DOT) # Items
+Survey data 1734
+Administrative records data 302
+Aggregate data 274
+Event/transaction data 210
+Clinical data 118
+Census/enumeration data 109
+Protein structure 95
+Observational data 30
+Program source code 10
+Roll call voting data 8
+
+# Citations
+
+43,686
+3326
+9440
+2400
+3469
+1019
+
+190
+575
+116
+236
+
+Data types (with URL only)
+
+Sequence data
+
+Profiling by array, gen, etc
+Individual (micro) level
+Numeric data
+
+Structured questionnaire
+Survey data
+Seismic:Reflection:MCS
+Statistical data
+
+Digital media
+
+EXCEL
+
+# Items
+
+3408
+
+352
+240
+216
+155
+127
+47
+41
+40
+25
+
+# Citations
+
+10,458
+752
+9024
+4317
+673
+1315
+185
+1352
+290
+101
+
+Part 3: results for Sample 2
+
+Sample 2 comprises all items from DCI satisfying the following criteria: two or more
+citations in DCI, a DOI or a URL and at least one altmetrics score in PlumX (n = 301
+
+items).
+
+val Springer

@@ -1,0 +1,56 @@
+734 Scientometrics (2016) 107:723-744
+
+Table 6 shows the general results for this sample. The total number of altmetrics scores
+is lower than the number of citations for all document types with or without a DOI.
+Furthermore, the mean altmetrics score is higher for data studies than for data sets.
+
+Tables 7 and 8 show the distributions of data types and subject areas in this sample.
+Most data with DOI are survey data, aggregate data, event over transaction data, whereas
+sequence data and images are most often referred to via URL only (see Table 6).
+Microdata with DOI and spectra with URL only are the data types with the highest
+altmetrics scores per item.
+
+In terms of subject areas the results of Table 8 are very similar to the results of Table 5.
+Taking into account the small sample size, however, it is notable that in some subject areas
+(e.g. Archaeology or Cell Biology) research data receive more interest on social media
+platforms, reflected by altmetrics scores, than via citations in traditional publications. This
+is also confirmed by the missing correlation between citations and altmetrics scores for this
+sample (see Figure 2 in Peters et al. 2015). In both cases it becomes clearly apparent that
+altmetrics can complement traditional impact evaluation.
+
+Nevertheless, coverage of research data on social media platforms is still low, e.g. from
+the nine repositories whose data studies and data sets were cited twice in DCI and had a
+
+Table 6 Citation and altmetrics results of Sample 2 (n = 301 items) according to document type
+
+Document type #Items Total citations Mean citations Maximum citations SD Variance
+With DOI
+Data set 15 173 11.53 52 13.75 189.12
+Data study 179 6716 37.52 1135 107.36 = 11,525.43
+Total 194 6889 35.51 1135 103.40 10,691.82
+Document type #Items Total scores Mean scores Maximum scores SD Variance
+With DOI
+Data set 15 34 2.27 6 1.75 3.07
+Data study 179 710 3.97 64 742 55.09
+Total 194 752 376.00 748 526.09 276,768.00
+Document type #Items Total citations Mean citations Maximum citations SD Variance
+
+With URL only
+
+Data set 24 172 TAT 46 10.12 102.41
+Data study 31 7719 25.13 272 51.67 2669.65
+Repository 44 9677 219.93 3193 662.92 439,464.20
+Total* 99 10,628 107.35 3193 451.61 203,954.50
+Document type # Items Total scores Mean scores Maximum scores SD Variance
+
+With URL only
+
+Data set 24 428 17.83 378 76.75 5890.23
+Data study 31 664 21.42 213 53.25 2835.65
+Repository 44 3961 90.02 1150 198.53 39,415.70
+Total* 99 5319 49.71 1150 139.82 19,549.38
+
+* 8 items with URL that were found in PlumX could not properly be identified (broken URL, wrong item,
+etc.)
+
+val Springer

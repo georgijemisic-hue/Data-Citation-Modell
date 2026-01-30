@@ -1,0 +1,56 @@
+726 Scientometrics (2016) 107:723-744
+
+e Coverage and intensity of references to research data in DCI and social media channels
+
+e How often and to what extent are research data cited?
+How does citedness evolve over time?
+e Are there any differences in the results of the tools used for altmetrics scores
+aggregation?
+e Formal aspects of data citations in DCI and social media channels
+Which identifiers are used for data citations and to what extent?
+What are the characteristics of cited research data?
+
+Which data types and disciplines are the most cited?
+From which sources do research data originate?
+
+e Differences in databases: DCI versus altmetrics
+
+e Which preferences can be observed?
+e What characteristics do uncited research data have?
+
+Data sources
+
+On the Web, a large number of data repositories are available to store and disseminate
+research data. The Thomson Reuters Data Citation Index (DCI), launched in (2012),
+provides an index of high-quality research data from various data repositories across
+disciplines and around the world. It enables search, exploration and bibliometric analysis
+of research data through a single point of access, i.e. the Web of Science (Torres-Salinas
+et al. 2013b). The selection criteria are mainly based on the reputation and characteristics
+of the repositories.* Three document types are available in the DCI: data set, data study,
+and repository. The document type “repository” can distort bibliometric analyses, because
+repositories are mainly considered as a source, but not as a document type.
+
+First coverage and citation analyses of the DCI have been performed April-June 2013
+by the EC3 bibliometrics group of Granada (Torres-Salinas et al. 2014; Torres-Salinas
+et al. 2013a). According to these studies, the data is highly skewed: Science areas
+accounted for almost 80 % of records in the database and four repositories contained 75 %
+of all the records in the database. 88 % of all records remained uncited. In Science,
+Engineering and Technology, citations are concentrated among datasets, whereas in the
+Social Sciences and Arts and Humanities, citations normally refer to data studies.
+
+Since these first analyses, DCI has been constantly growing, now indexing nearly two
+million records from high-quality repositories around the world. One of the most important
+enhancements of the DCI has undoubtedly been the inclusion of “figshare”? as new data
+source, which led to an increase of almost a half million of data sets and 40,000 data
+studies (i.e. about one-fourth of the total coverage in the database).
+
+In contrast to the DCI, where citation information is already summarized, gathering
+altmetrics data is quite laborious since they are spread over a variety of social media
+platforms which each offer different applications programming interfaces (APIs). Tools,
+
+4 http://thomsonreuters.com/data-citation-index, http://thomsonreuters.com/products/ip-science/04_037/
+dci-selection-essay.pdf.
+
+> http://figshare.com.
+
+val Springer

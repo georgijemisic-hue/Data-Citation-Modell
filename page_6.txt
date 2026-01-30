@@ -1,0 +1,56 @@
+728 Scientometrics (2016) 107:723-744
+
+conclusions about the entire DCI, but deliberately uses the subset of more frequently cited
+data sets. The following metadata fields were used in the analysis: available DOI or URL,
+document type, source, research area, publication year, data type, number of citations and
+ORCID availability.'* Then, the citedness in the database was computed for each decade
+considered in this study and analysed in detail for each year since 2000. Afterwards, we
+analysed the distribution of document types, data types, sources and research areas with
+respect to the availability or non-availability of the permanent identifier DOI reported by
+DCI.
+
+After this, all research data with two or more citations and with an available DOI
+(n = 2907 items) were analysed with PlumX, ImpactStory, and Altmetric.com. The cov-
+erage on social media platforms and the altmetric scores obtained from all three tools were
+analysed and compared. Finally, all other items with two or more citations and an available
+URL (n = 8027 items) were also analysed in PlumX, the only tool enabling analyses based
+on URLs, and the results were compared with the ones obtained for items with a DOI.
+
+We also analysed the distribution of document types, data types, sources and research
+areas (i.e. disciplines) for all research data with two or more citations and at least one
+altmetric score (Sample 2; n = 301 items) with respect to the availability or non-avail-
+ability of the permanent identifier DOI reported by DCI (items with DOI and URL or items
+with URL only).
+
+Since several studies on research papers showed that citations do only moderately
+correlate with altmetric scores (i.a. Haustein et al. 2014a, b; Schlogl et al. 2014), we
+investigated the relationship between citations and altmetrics for research data as well. To
+this end, we examined whether uncited research data is better represented in PlumX or
+whether discipline specific differences in citation and altmetric counts exist. Hence, we
+analysed the availability of both citations and altmetrics for all research data published
+between 2011 and 2013 in four selected disciplines (Astronomy and Astrophysics,
+Chemistry, Mathematics, Sociology) to determine discipline-specific dependencies (Sam-
+ple 3; n = 1276; 991, 125 and 1662 items respectively for each discipline, total = 4054
+items) and to verify whether cited research data have more and higher altmetrics scores
+than uncited research data. The four disciplines were chosen because they are well com-
+parable to the categories available in figshare, the largest research data provider in DCI.
+Since research showed (Haustein et al. 2014c) that recent publications are better covered
+on social media platforms, favour was given to the last full 3 years from time of data
+collection (i.e. December 2014) although this leaves us with a comparatively small citation
+window.
+
+Results and discussion
+
+Part 1: general results
+
+Table | gives an overview of the general results obtained in this study. The amount of
+research data available in the DCI as well as the total number of research data that has been
+cited at least once has increased over the last decades. Our analysis, however, revealed a
+
+high level of uncitedness of research data, which corresponds to the findings of Torres-
+Salinas et al. (2013b). A more detailed analysis for each year (see Fig. 1) shows, however,
+
+'3 The DCI field “data type” was manually merged to more general categories; e.g. “survey data in social
+sciences” was merged with the category “survey data”.
+
+val Springer

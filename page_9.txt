@@ -1,0 +1,58 @@
+Scientometrics (2016) 107:723-744 731
+
+Data studies are on average more often cited than data sets (17.5 vs. 3.2 citations per item),
+and data studies with a DOI attract on average more citations than those with a URL (20 vs.
+14 mean citations per item).
+
+The number of repositories in the data set was low with a total number of 51. “Re-
+pository” is the document type, which attracts the most citations per item. This finding is in
+line with the results of Belter (2014) who also found aggregated data sets—Belter calls
+them “global-level data sets”—to be more cited. However, such citing behaviour has a
+negative side effect on repository content (i.e., the single data sets), since it is not properly
+attributed in favour of citing the repository as a whole.
+
+The high values of SD and variance illustrate the skewness of the citation distribution
+(see Figure 1 in Peters et al. 2015). Almost half of the research data (4974 items; 45.5 %)
+have only two citations. Six items, two repositories and four data studies, from different
+decades (PY = 1981, 1984, 1995, 2002, 2011, and 1998 sorted by descending number of
+citations) attracted more than 1000 citations and were responsible for almost 30 % of the
+total number of citations.
+
+Considering their origin, considerable differences were also reported in Sample 1 for
+items with or without a DOI (see Table 3). All twice or more frequently cited research data
+with a DOI are archived in only nine repositories, while 92 repositories are responsible for
+research data without a DOI.
+
+Table 4 shows the top 10 repositories with regard to the number of items. Considering
+the number of citations, there are three other repositories, which account for more than
+1000 citations each: Manitoba Centre for Health Policy Population Health Research Data
+Repository (29 items with a total of 1631 citations), CHILDES—Child Language Data
+Exchange System (one item with 3082 citations), and World Values Survey (one item with
+3193 citations). Interestingly, although “figshare” accounts for almost 25 % of the DCI, no
+item from “figshare” was cited at least twice in DCI. For a more in-depth analysis of
+figshare see Kraker et al. (2015). We also noted that the categorization of figshare items is
+missing. All items are assigned to the Web of Science category (WC) “Multidisciplinary
+Sciences” or the Research Area (SU) “Science and Technology/Other Topics” preventing
+detailed topic-based citation analyses. Furthermore, only nine items from Sample 1 were
+related to an ORCID, three data sets with a DOI, and three data sets and data studies with a
+URL.
+
+Table 4 also shows that there are big differences between the most cited data types
+when considering research data with a DOI or just a URL. Survey data, aggregate data, and
+clinical data are the most cited ones of the first group (with a DOD, while sequence data
+and numerical and individual level data are the most cited data types of the second group
+(with a URL). Apart from survey data, there is no overlap in the top 10 data types indexed
+in DCI. Similar results were obtained when considering data sets and data studies
+separately.
+
+Disciplinary differences become apparent in the citations of DOIs and URLs as well as
+in the use of certain document types. As shown in Table 5, it is more common to refer to
+data studies via DOIs in the Social Sciences than in the Natural and Life Sciences, where
+the use of URLs for both data studies and data sets is more popular. These findings confirm
+the results from Torres-Salinas et al. (2014). The authors report that citations in Science,
+Engineering and Technology citations are concentrated on data sets, whereas the majority
+of citations in the Social Sciences and Arts and Humanities refer to data studies. The
+results of Table 5 suggest that these differences could be simply related to the availability
+of a DOL
+
+val Springer

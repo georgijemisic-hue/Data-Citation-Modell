@@ -1,0 +1,69 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+310env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+# Falls du keine Checkpoint-Dateien willst:
+.virtual_documents/
+
+# --- Machine Learning / Data ---
+# Große Datensätze (oft besser auf Drive/S3)
+# data/
+# *.csv
+# *.json
+# *.h5
+# *.pt
+# *.pkl
+
+# --- OS / IDE ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.vscode/
+.idea/
+
+
+# Daten und PDFs ignorieren
+data/
+*.pdf
+*.zip
+*.json
+*.csv
+*.html
+
+# Software-Binaries ignorieren
+poppler-24.08.0/
+
+# Modell-Checkpoints ignorieren (sehr wichtig!)
+scibert_results/
+*.safetensors
+*.pt
+*.bin
+*.pth

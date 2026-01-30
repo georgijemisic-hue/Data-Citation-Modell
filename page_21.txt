@@ -1,0 +1,73 @@
+Scientometrics (2016) 107:723-744 743
+
+depend on the nature and structure of the underlying research data, e.g., in terms of data
+curation and awarding of DOIs.
+
+Acknowledgments The study is an extended version of the paper “Research Data Explored: Citations
+versus Altmetrics” which was presented at the 2015 ISSI Conference in Istanbul. We thank the ISSI
+committee for recognizing the conference paper with an outstanding paper award (http://issi2015.org/en/
+ISSI-2015Awards.html) and the anonymous reviewer for improving the manuscript for the Scientometrics
+special issue. Furthermore, this analysis was done within the scope of e-Infrastructures Austria (http://e-
+infrastructures.at/). The authors thank Dr. Uwe Wendland (Thomson Reuters) and Stephan Buettgen
+(EBSCO) for granted trial access to Data Citation Index resp. PlumX. The Know-Center is funded within the
+Austrian COMET program—Competence Centers for Excellent Technologies—under the auspices of the
+Austrian Federal Ministry of Transport, Innovation and Technology, the Austrian Federal Ministry of
+Economy, Family and Youth, and the State of Styria. COMET is managed by the Austrian Research
+Promotion Agency FFG.
+
+Open Access This article is distributed under the terms of the Creative Commons Attribution 4.0 Inter-
+national License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution,
+and reproduction in any medium, provided you give appropriate credit to the original author(s) and the
+source, provide a link to the Creative Commons license, and indicate if changes were made.
+
+References
+
+Bauer, B., Ferus, A., Gorraiz, J., Griindhammer, V., Gumpenberger, C., & Maly, N., et al. (2015).
+Researchers and their data. Results of an Austria survey—Report 2015. Version 1.2. doi:10.5281/
+zenodo.34005
+
+Belter, C. W. (2014). Measuring the value of research data: A citation analysis of oceanographic data sets.
+PLoS One, 9(3), €92590. doi: 10.137 1/journal.pone.0092590.
+
+Borgman, C. L. (2012). The conundrum of sharing research data. Journal of the American Society for
+Information Science and Technology, 63, 1059-1078.
+
+Bornmann, L. (2014). Do altmetrics point to the broader impact of research? An overview of benefits and
+disadvantages of altmetrics. Journal of Informetrics, 8(4), 895-903. doi:10.1016/j.joi.2014.09.005.
+
+Costas, R., Meijer, I., Zahedi, Z., & Wouters, P. (2012). The value of research data—Metrics for data sets
+from a cultural and technical point of view. a knowledge exchange report. http://www.knowledge-
+exchange.info/datametrics. Accessed July 11, 2015.
+
+Fecher, B., Friesike, S., & Hebing, M. (2015a). What drives academic data sharing? PLoS One, 10(2),
+e0118053. doi:10.1371/journal.pone.0118053.
+
+Fecher, B., Friesike, S., Hebing, M., Linek, S., & Sauermann, A. (2015b). A reputation economy: Results
+from an empirical survey on academic data sharing. DIW Discussion Papers. http://www.diw.de/
+discussionpapers. Accessed November 25, 2015.
+
+Haustein, S., Lariviére, V., Thelwall, M., Amyot, D., & Peters, I. (2014a). Tweets vs. Mendeley readers:
+How do these two social media metrics differ. /T7-Journal, 56(5), 207-215. doi:10.1515/itit-2014-1048.
+
+Haustein, S., Peters, I., Bar-Ilan, J., Priem, J., Shema, H., & Terliesner, J. (2014b). Coverage and adoption of
+altmetrics sources in the bibliometric community. Scientometrics, 101(2), 1145-1163. doi:10.1007/
+s11192-013-1221-3.
+
+Haustein, S., Peters, I., Sugimoto, C. R., Thelwall, M., & Lariviére, V. (2014c). Tweeting biomedicine: An
+analysis of tweets and citations in the biomedical literature. Journal of the American Society for
+Information Science and Technology, 65(4), 656-669. doi:10.1002/asi.23101.
+
+Jobmann, A., Hoffmann, C.P., Kiinne, S., Peters, I., Schmitz, J., & Wollnik-Korn, G. (2014). Altmetrics for
+large, multidisciplinary research groups: Comparison of current tools. Bibliometrie-Praxis und For-
+schung, 3. http://www.bibliometrie-pf.de/article/viewFile/205/258. Accessed July 11, 2015.
+
+Konkiel, S. (2013). Altmetrics. A 21st-century solution to determining research quality. Information Today,
+37(4).  http://www.infotoday.com/OnlineSearcher/Articles/Features/Altmetrics-A-stCentury-Solution-
+to-Determining-Research-Quality-90551.shtml. Accessed July 11, 2015.
+
+Kraker, P., Lex, E., Gorraiz, J., Gumpenberger, C., & Peters, I. (2015). Research data explored II: The
+anatomy and reception of figshare. In Books of Abstracts of Research organizations under scrutiny:
+New indicators and analytical results. 20th International Conference on Science and Technology
+Indicators, Lugano, Switzerland (pp. 77-79). http://arxiv.org/abs/1503.01298. Accessed July 11, 2015.
+
+val Springer

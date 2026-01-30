@@ -1,0 +1,54 @@
+Scientometrics (2016) 107:723-744 737
+
+The comparison of altmetrics aggregation tools also revealed that ImpactStory only
+found Mendeley reader statistics for research data: 78 DOIs had 257 readers. Additionally,
+ImpactStory found one other DOI in Wikipedia. ImpactStory found five items, which have
+not been found by PlumX, although they both relied on the same data source (Mendeley);
+the Mendeley data scores were exactly the same in PlumX and in ImpactStory.
+
+PlumX found 18 items that were not available via ImpactStory. These research data
+were distributed on social media platforms (mostly shares in Facebook) and one entry has
+been used via click on a Bitly-URL. The tool Altmetric.com found only one of 194 items.
+
+As already reported in previous analyses (Jobmann et al. 2014), PlumX is the tool with
+the highest coverage of research products found on social media platforms. Whereas
+Mendeley is well covered in ImpactStory, no other social media metrics were found for the
+data set used in this study.
+
+Part 5: results for Sample 3
+
+Table 11 presents the amount of and the citation numbers for different types of research
+data published between 2011 and 2013. Most of the research data is reported for Sociology,
+which is also the discipline with the most citations in total. Similar to the results reported
+above, the percentage of research data with DOI varies considerably between the disci-
+plines covered by the DCI: in Astronomy and Astrophysics, <1 % of research data come
+with a DOI, whereas in Sociology and Mathematics the percentage ranges between 10 %
+and 14 %. DOIs are most prominent in Chemistry where 38 % of research data have a
+
+Table 9 PlumX altmetrics scores for all document types in Sample 2 (n = 301 items) with or without DOI
+
+Document With DOI With URL only
+‘ype Data Data Total Data Data Repository Total
+set study set study
+# Items 15 179 194 24 31 44 99
+Captures Sum 32 471 503. 0 0 30 30
+Mean 2.13 2.63 2.59 0.00 0.00 0.68 0.28
+Max 6 48 48 0 0 23 23
+Social media Sum 1 220 221 407 281 3060 3890
+Mean 0.07 1.23 1.14 16.96 9.06 69.55 36.36
+Max 1 58 58 366 119 1008 1008
+Mentions Sum 1 13 14 13 62 433 629
+Mean 0.07 0.07 0.07 0.54 2.00 9.84 5.88
+Max 1 4 4 12 31 119 120
+Usage Sum 0 6 6 8 321 438 7710
+Mean 0.00 0.03 0.03 0.33 10.35 9.95 7.20
+Max 0 6 6 4 187 92 187
+Total entries 34 710 744 = 428 664 3961 5319
+% Captures 94.1 66.3 67.6 0.0 0.0 0.8 0.6
+% Social 2.9 31.0 29.7 95.1 42.3 773 73.1
+media
+% Mentions 2.9 1.8 1.9 3.0 9.3 10.9 11.8
+
+% Usage 0.0 0.8 0.8 1.9 48.3 11.1 14.5
+
+val Springer

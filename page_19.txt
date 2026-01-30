@@ -1,0 +1,55 @@
+Scientometrics (2016) 107:723-744 741
+
+The disciplinary analysis showed that altmetrics scores vary between disciplines at a
+low level; a very limited amount of research data (<1 % in each discipline) received any
+altmetrics scores in these disciplines at all. Only a number of research data from
+Astronomy and Astrophysics has received scores across various sources.
+
+Formal aspects of data citations in DCI and social media channels
+
+In the DCI, the availability of cited research data with a DOI is rather low. A reason for this
+may be the increase of available and indexed research data in recent years. Furthermore,
+the percentage of cited research data with a DOI has not increased as expected, which
+indicates that citations do not depend on this standard identifier in order to be processed by
+the DCI. Nevertheless, data studies with a DOI attract more citations than those with a
+URL. In a nutshell, the analyses showed that there is a low number of research data with a
+DOI in general and that there are considerable differences in the adoption of DOIs across
+disciplines as well as across research data types (e.g., data studies). Surprisingly, the DOI
+in cited research data has so far been more embraced in the Social Sciences than in the
+Natural Sciences.
+
+Furthermore our study shows an extremely low number of research data with two or
+more citations (only nine out of around 10,000) related to an ORCID. Only three of them
+had a DOI likewise. This illustrates that we are still a far cry from the establishment of
+permanent identifiers and their optimal interconnectedness in a data source.
+
+The qualitative studies on data sharing (Tenopir et al. 2011; Wallis et al. 2013) already
+showed that there are many uncertainties regarding sharing and reuse of research data on
+the researchers’ side. Hence, we may argue that differences in URL and DOI citation
+behaviour as well as the lack of data citations at all might be due to the lack of knowledge
+on how to formally refer to data sets as well as on how to find reusable data sets. The lack
+of standardized data citation practices is even more problematic considering that there is
+often more than one research product associated with a data set. There are, however, first
+approaches towards citation standards, e.g. the American Psychological Association (APA)
+recommends to use the DOI first and then the URL—depending on the availability.” They
+argue that the DOI is preferable to the URL since the DOI is a persistent identifier.'° A
+more speculative explanation—which needs to be backed up with future research, but is
+informed by the disciplinary differences in URL-/DOI-use—is that the different practices
+of citing URLs or DOIs may point to the researchers’ different concepts of the referenced
+scientific products, in this case research data. This investigation might be especially useful
+by applying disciplinary lenses.
+
+Differences in databases: DCI versus altmetrics
+
+No correlation between citation and altmetrics scores could be observed in our preliminary
+analysis: neither the most cited research data nor the most cited sources (repositories)
+received the highest scores in the altmetrics aggregator PlumX. The low percentage of
+altmetrics scores for research data with two or more citations corroborates a threefold
+hypothesis: First, research data are either rarely published or not findable on social media
+platforms, because DOIs or URLs are not used in references thus resulting in a low
+coverage of items. Second, research data are not widely shared on social media by the
+
+'S http://blog.apastyle.org/apastyle/2013/12/how-to-cite-a-data-set-in-apa-style.html.
+16 http://blog.apastyle.org/apastyle/2014/07/how-to-use-the-new-doi-format-in-apa-style.html.
+
+val Springer

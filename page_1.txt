@@ -1,0 +1,50 @@
+Scientometrics (2016) 107:723-744 he
+DOI 10.1007/s11192-016-1887-4 @® CrossWark
+
+Research data explored: an extended analysis of citations
+and altmetrics
+
+Isabella Peters’? - Peter Kraker® - Elisabeth Lex‘ -
+Christian Gumpenberger” + Juan Gorraiz*
+
+Received: 15 July 2015/Published online: 15 February 2016
+© The Author(s) 2016. This article is published with open access at Springerlink.com
+
+Abstract In this study, we explore the citedness of research data, its distribution over
+time and its relation to the availability of a digital object identifier (DOI) in the Thomson
+Reuters database Data Citation Index (DCI). We investigate if cited research data “im-
+pacts” the (social) web, reflected by altmetrics scores, and if there is any relationship
+between the number of citations and the sum of altmetrics scores from various social media
+platforms. Three tools are used to collect altmetrics scores, namely PlumX, ImpactStory,
+and Altmetric.com, and the corresponding results are compared. We found that out of the
+three altmetrics tools, PlumX has the best coverage. Our experiments revealed that
+research data remain mostly uncited (about 85 %), although there has been an increase in
+citing data sets published since 2008. The percentage of the number of cited research data
+with a DOI in DCI has decreased in the last years. Only nine repositories are responsible
+
+DX] Isabella Peters
+i.peters@zbw.eu
+
+Peter Kraker
+pkraker@know-center.at
+
+Elisabeth Lex
+elex @know-center.at
+
+Christian Gumpenberger
+christian.gumpenberger @univie.ac.at
+
+Juan Gorraiz
+juan.gorraiz @univie.ac.at
+
+ZBW Leibniz Information Centre for Economics, Diisternbrooker Weg 120, 24105 Kiel, Germany
+2 Kiel University, Christian-Albrechts-Platz 4, 24118 Kiel, Germany
+Know-Center, Inffeldgasse 13, 8010 Graz, Austria
+
+Knowledge Technologies Institute, Graz University of Technology, Inffeldgasse 13, 8010 Graz,
+Austria
+
+Vienna University Library, Department of Bibliometrics & Publication Strategies, University of
+Vienna, Boltzmanngasse 5, 1090 Vienna, Austria
+
+val Springer

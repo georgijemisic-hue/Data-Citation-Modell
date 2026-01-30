@@ -1,0 +1,60 @@
+730 Scientometrics (2016) 107:723-744
+
+Table 2 Citation distribution of Sample 1 (n = 10,934 items)
+
+Items with at Document #Items ‘Total Mean Maximum SD Variance
+
+least 2 citations —_ type citations citations _ citations
+
+All Data set 5641 17,984 3.19 121 3.38 11.46
+Data study 5242 91,623 17.48 1236 50.22 2521.67
+Repository 51 10,076 197.57 3193 618.73 382,824.45
+Total 10,934 119,683 10.95 3193 56.39 3179.49
+
+With DOI Data set 342 977 2.86 52 3.86 14.93
+Data study 2565 53,293 20.78 1236 63.44 4024.45
+Total 2907 54,270 18.67 1236 59.88 3585.92
+
+With URL only Data set 5299 17,007 3.21 121 3.35 11.23
+Data study 2677 38,330 14.32 272 32.59 1062.31
+Repository 51 10,076 197.57 3193 618.73 382,824.45
+Total 8027 65,413 8.15 3193 54.80 3003.30
+
+that the citedness is comparatively higher for research data published in recent years
+although the citation window is shorter. Many research data published after 2007 have
+been attracting citations.
+
+The results also show a very low percentage of altmetrics scores available for research
+data with two or more citations (see Table 1). But in this case, two different trends can be
+observed: the percentage of data with DOI referred to on social media platforms is steadily
+increasing while the percentage of data with just a URL is steadily decreasing in the same
+time frame.
+
+Interestingly, since 1990, there has been a strong rise in the number of research data,
+which can be referred to via URLs (mean = 320.24 items per year, min = 2 items,
+max = 3809 items in 2012). This URL-referenced research data also gained the most
+citations in total (58,285 citations, mean = 2331.4 citations per year, min = 4 citations,
+max = 15,868 citations for 2010). This corresponds to the results of Belter (2014) but,
+nevertheless, is surprising given extensive DOI promotion initiatives (e.g. the DataCite
+project), which resulted in a total of 2453 items (mean = 98.12 items, min = 2 items,
+max = 210 items in 2010) and of 47,190 citations for data sets published between 1990
+and 2014 (mean = 1887.6 citations per year, min = 4, max = 7424 citations for 1999).
+
+The percentage of research data with DOI and altmetrics scores in PlumX, the tool with
+the highest coverage of research data found in this study, is lower than expected (ranging
+between 4 and 9 %) but actually has doubled for data published in the last decades, which
+confirms the interest in younger research data and an increase in social media activity of
+the scientific community in recent years.
+
+Part 2: results for Sample 1
+
+Table 2 shows an overview on the citation distribution of Sample 1 (10,934 items with at
+least two citations in DCI) for items with a DOI or a URL separated according to the three
+main DCI document types (data set, data study, and repository'*). The results reveal that
+
+almost half of the data studies already have a DOI (48.9 %), but only few data sets do so.
+
+'4 Bven if we consider repositories not really to be a document type, they were included in Table 2 to give a
+complete picture of the citation volume in DCI.
+
+val Springer
